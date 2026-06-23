@@ -1,0 +1,295 @@
+.header {
+    position: relative;
+    border: 3px solid rgba(245,230,211,0.8);
+    border-radius: 25px;
+
+    box-shadow:
+        0 0 15px rgba(245,230,211,0.4),
+        0 0 40px rgba(245,230,211,0.25);
+
+    backdrop-filter: blur(5px);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#73559F;
+    font-family:Georgia, serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+.header {
+    position: relative;
+    border: 3px solid rgba(245,230,211,0.8);
+    border-radius: 25px;
+
+    box-shadow:
+        0 0 15px rgba(245,230,211,0.4),
+        0 0 40px rgba(245,230,211,0.25);
+
+    backdrop-filter: blur(5px);
+}
+.container{
+
+    width:85%;
+    max-width:1400px;
+
+    display:grid;
+
+    grid-template-columns:
+    2fr
+    1.2fr
+    1.5fr;
+
+    gap:20px;
+
+    animation:entrada 1s ease;
+}
+
+@keyframes entrada{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.card{
+
+    background:#555D9F;
+
+    color:#D6CABF;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 35px #555D9F(0,0,0,.25);
+
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 40px #555D9F(0,0,0,.35);
+
+}
+
+.header{
+
+    grid-column:1/4;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    text-align:center;
+}
+
+.header h1{
+
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.header p{
+
+    letter-spacing:5px;
+    font-size:.9rem;
+}
+
+.decoracion {
+    font-size: 70px;
+    transition: transform 0.3s;
+}
+.decoracion:hover {
+    transform: scale(1.2);
+}
+
+h2{
+
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.perfil{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.perfil p{
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    padding:15px 25px;
+
+    border:1px solid #D6CABF;
+    border-radius:50px;
+
+    text-decoration:none;
+    color:#D6CABF;
+
+    width:fit-content;
+
+    margin-top:20px;
+}
+
+.btn:hover{
+
+    background:#55819F;
+    color:#73559F;
+}
+
+.foto{
+
+    overflow:hidden;
+}
+
+
+.foto img{
+    width:100%;
+    height:100%;
+    border-radius: 5%;
+    object-fit: cover;
+
+    border: 4px solid #F5E6D3;
+
+    box-shadow:
+    0 0 20px rgba(245,230,211,.5),
+    0 0 50px rgba(245,230,211,.3);
+
+    display:block;
+    margin:auto;
+}
+.skill{
+    margin-bottom:25px;
+}
+
+.skill-info{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.skill-info img{
+    width:35px;
+    height:35px;
+    margin-right:12px;
+}
+
+.skill-info span{
+    font-size:1rem;
+}
+
+.porcentaje{
+    margin-left:auto;
+    font-weight:bold;
+}
+
+.barra{
+    width:100%;
+    height:10px;
+    background:#55819F;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progreso{
+    height:100%;
+    background:#73559F;
+    border-radius:20px;
+    transition:1.5s;
+}
+
+.ai{width:90%;}
+.ps{width:85%;}
+.id{width:80%;}
+.html{width:90%;}
+
+.educacion h3,
+.edu-item {
+    margin-bottom: 20px;
+}
+
+/* Línea debajo del título (SENA, colegio, etc) */
+.edu-item h3 {
+    color: #F5E6D3;
+    font-size: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Texto */
+.edu-item p {
+    margin-top: 8px;
+    color: #F5E6D3;
+}
+
+/* Fechas */
+.edu-item span {
+    display: block;
+    font-size: 14px;
+    color: #F5E6D3;
+    margin-bottom: 5px;
+}
+.experiencia h3{
+
+    margin-bottom:15px;
+}
+
+.contacto p{
+
+    margin:15px 0;
+
+    font-size:1.1rem;
+}
+
+.contacto i{
+
+    width:30px;
+}
+
+@media(max-width:1100px){
+
+    .container{
+
+        grid-template-columns:1fr;
+    }
+
+    .header{
+
+        grid-column:auto;
+
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .header h1{
+
+        font-size:2.5rem;
+    }
+
+}
